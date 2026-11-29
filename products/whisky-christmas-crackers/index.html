@@ -8,12 +8,12 @@
 
   <!-- SEO -->
   <title>
-  Luxury Whisky Christmas Crackers | Azu Spirits
+  Luxury Scotch Whisky Christmas Crackers | Azu Spirits
 </title>
 
 <meta
   name="description"
-  content="Azu Spirits luxury whisky Christmas crackers. Six premium single malt whiskies, festive surprises and a tasting guide. A brand new tasting experience made for the Christmas table."
+  content="Azu Spirits luxury Scotch whisky Christmas crackers. Six premium single malt whiskies, festive surprises and a tasting guide. A brand new tasting experience and gift made for the Christmas table."
 >
 
   <meta
@@ -34,7 +34,7 @@
 
   <meta
     property="og:title"
-    content="Whisky Christmas Crackers | Azu Spirits"
+    content="Scotch Whisky Christmas Crackers | Azu Spirits"
   >
 
   <meta
@@ -62,7 +62,7 @@
 
   <meta
     name="twitter:title"
-    content="Whisky Christmas Crackers 2026 | Azu Spirits"
+    content="Scotch Whisky Christmas Crackers 2026 | Azu Spirits"
   >
 
   <meta
@@ -83,7 +83,7 @@
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Whisky Christmas Crackers 2026",
+    "name": "Scotch Whisky Christmas Crackers",
     "description": "Azu Spirits luxury whisky Christmas crackers. Six premium single malt whiskies, festive surprises and a tasting guide.",
     "url": "https://www.azuspirits.co.uk/products/whisky-christmas-crackers/",
     "publisher": {
@@ -121,7 +121,7 @@
     "url": "https://www.azuspirits.co.uk/products/whisky-christmas-crackers/",
     "priceCurrency": "GBP",
     "price": "99.00",
-    "availability": "https://schema.org/PreOrder",
+    "availability": "https://schema.org/InStock",
     "itemCondition": "https://schema.org/NewCondition",
     "seller": {
       "@type": "Organization",
@@ -191,10 +191,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can I cancel or change my preorder?",
+      "name": "Can I cancel or change my order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We accept returns and can offer a full refund if you contact us within 7 days. See our returns policy at https://www.azuspirits.co.uk/shipping-returns/. Contact us with any changes to your pre-order and we will do our best to accommodate them."
+        "text": "We accept returns and can offer a full refund if you contact us within 7 days. See our returns policy at https://www.azuspirits.co.uk/shipping-returns/. Contact us with any changes to your order and we will do our best to accommodate them."
       }
     }
   ]
@@ -484,7 +484,7 @@ img {
   font-weight: bold;
 }
 
-.nav-toggle {
+.nav-toggle { 
   display: none;
   background: none;
   border: none;
@@ -543,10 +543,12 @@ img {
       
     }
   
+ 
+  
 /* Product Container */
 
 .product-container {
-  max-width: 1200px;
+  max-width: 1000px;
   margin: 3rem auto;
   padding: 0 2rem 2rem;
   display: block;
@@ -558,13 +560,6 @@ img {
   height: fit-content;
 }
 
-.product-image {
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-  margin-bottom: 2rem;
-}
 
 .product-image:last-child {
   margin-bottom: 0;
@@ -578,14 +573,21 @@ img {
 /* Product Details */
 
 .product-details h1 {
-  font-size: 2rem;
+  font-size: 2.5rem;
   margin-bottom: 0.5rem;
   color: #1a1a1a;
   font-weight: 600;
-  text-transform: uppercase;
+  text-transform: none;
   letter-spacing: 2px;
   font-family: "Cormorant Garamond", serif;
   line-height: 1.4;
+}
+  
+  .product-details h2.product-subtitle {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  line-height: 1.5;
+  margin-top: 0;
 }
 
 .product-subtitle {
@@ -1725,7 +1727,7 @@ html {
     margin-top: 0.5rem;
     border-radius: 4px;
   }
-
+ 
   .has-dropdown.open .dropdown-menu {
     display: block !important;
   }
@@ -2464,11 +2466,17 @@ html {
 .tour-gallery-dot { width: 14px; height: 14px; padding: 0; border-radius: 50%; border: 1px solid #A4343A; background: transparent; cursor: pointer; }
 .tour-gallery-dot[aria-current="true"] { background: #A4343A; }
 .tour-gallery button:focus-visible, .tour-gallery-track:focus-visible { outline: 3px solid #A4343A; outline-offset: 3px; }
-@media (max-width: 1024px) {
-  .tour-preorder-image { width: 100%; max-width: 680px; justify-self: center; }
-  .tour-preorder-content { padding: 2.5rem 1.5rem; }
-}
 
+
+  /* Limit the product gallery on desktop */
+@media (min-width: 640px) {
+  .tour-preorder-image.tour-gallery {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+  
 </style>
 
 
@@ -2574,6 +2582,7 @@ html {
   <!-- BLIND CHRISTMAS LAUNCH -->
   <main>
 
+   
 <!-- ============================================================
      ORDER CTA
      ============================================================ -->
@@ -2585,7 +2594,7 @@ html {
     <!-- PRODUCT IMAGE --> 
     <div class="tour-preorder-image tour-gallery" role="region" aria-roledescription="carousel" aria-label="Scotch Whisky Christmas Crackers product images">
 <div class="tour-gallery-track" tabindex="0" aria-label="Product photos. Use left and right arrows to browse.">
-<figure class="tour-gallery-slide"><img src="https://www.azuspirits.co.uk/images/products/azu-christmas-crackers-web.jpeg" alt="Scotch single malt tasting gift set" loading="lazy"></figure>
+<figure class="tour-gallery-slide"><img src="https://www.azuspirits.co.uk/images/products/azu-christmas-crackers-web.jpeg" alt="Scotch single malt tasting gift set" fetchpriority="high"></figure>
  
   <figure class="tour-gallery-slide"><img src="https://www.azuspirits.co.uk/images/products/azu-xmas-cracker-set.jpeg" alt="Scotch whisky blind tasting Christmas crackers" loading="lazy"></figure>
   <figure class="tour-gallery-slide"><img src="https://www.azuspirits.co.uk/images/products/azu-whisky-christmas-crackers-alt2.jpeg" alt="Blind tasting bottles in premium whisky gift set" loading="lazy"></figure><figure class="tour-gallery-slide"><img src="https://www.azuspirits.co.uk/images/products/azu-whisky-christmas-crackers-inside-alt2.jpeg" alt="Whisky Christmas Crackers" loading="lazy"></figure>
@@ -2606,14 +2615,19 @@ html {
     
     <!-- Product Details -->
     <div class="product-details">
- 
-      <p class="product-subtitle">An entertaining whisky tasting experience made for the Christmas table</p>
+      
+
+
+  <h1>Luxury Scotch Whisky Christmas Crackers</h1>
+  <h2 class="product-subtitle">Six premium single malt Scotch whiskies to blind taste at the Christmas table</h2>
+
+  
       
       <div class="product-price">
         £99.00
       </div>
        <div class="product-description">
-           <p style="font-size: 12px;">Featuring Kilchoman Rockside 11, Glenturret Eclosion, Aberfeldy 21 Pauillac Exceptional Cask Finish, Laphroaig Lore, Tobermory 21 Manzanilla & Ledaig Castaway </p>
+           <p style="font-size: 15px;">Featuring Kilchoman Rockside 11, Glenturret Eclosion, Aberfeldy 21 Pauillac Exceptional Cask Finish, Laphroaig Lore, Tobermory 21 Manzanilla & Ledaig Castaway </p>
        <p>Make Christmas a little more interesting with six exceptional single malt Scotch whiskies, presented in luxury Christmas crackers.</p>
 
 <p>Each cracker contains a 30ml whisky tasting bottle, a festive hat, a Christmas joke and a mini wax-sealed envelope concealing the identity of the whisky.</p>
@@ -2761,11 +2775,11 @@ A little whisky discovery, a little friendly competition, and a rather different
   
   <div class="carousel-dots"></div>
 </div>
-       </div> <!-- End product-details -->
-  </div>   
-      
-      
-    </section>
+       
+             </div> <!-- End product-details -->
+  </div> <!-- End product-container -->
+</div> <!-- End tour-preorder-inner -->
+</section>
 
     
 <!-- CHRISTMAS CRACKERS FAQ -->
@@ -2857,19 +2871,19 @@ A little whisky discovery, a little friendly competition, and a rather different
             Yes! All our sets come gift-ready and you can include a gift note at checkout.
           </p>
           <p>
-            We will send you an email with shipping information ad you can leave a number for delivery notifications at checkout.
+            We will send you an email with shipping information and you can leave a number for delivery notifications at checkout.
           </p>
         </div>
       </details>
       
        <details class="faq-item">
-        <summary>Can I cancel or change my preorder?</summary>
+        <summary>Can I cancel or change my order?</summary>
         <div class="faq-answer">
           <p>
              We accept returns and can offer a full refund if you contact us within 7 days. See our returns policy <a href="https://www.azuspirits.co.uk/shipping-returns/">here</a>
           </p>
           <p>
-            <a href="/contact/"> Email</a> us with any changes and we will do our best to accomodate them.
+            <a href="/contact/"> Email</a> us with any changes and we will do our best to accommodate them.
           </p>
         </div>
       </details>

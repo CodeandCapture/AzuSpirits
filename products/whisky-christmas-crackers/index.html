@@ -8,12 +8,12 @@
 
   <!-- SEO -->
   <title>
-  Whisky Christmas Crackers 2026 | Pre-Order | Azu Spirits
+  Luxury Whisky Christmas Crackers | Azu Spirits
 </title>
 
 <meta
   name="description"
-  content="Pre-order Azu Spirits luxury whisky Christmas crackers, arriving 1 December. Six premium single malt whiskies, festive surprises and a tasting guide."
+  content="Azu Spirits luxury whisky Christmas crackers. Six premium single malt whiskies, festive surprises and a tasting guide. A brand new tasting experience made for the Christmas table."
 >
 
   <meta
@@ -34,12 +34,12 @@
 
   <meta
     property="og:title"
-    content="Whisky Christmas Crackers 2026 | Pre-Order | Azu Spirits"
+    content="Whisky Christmas Crackers | Azu Spirits"
   >
 
   <meta
     property="og:description"
-    content="Pre-order Azu Spirits luxury whisky Christmas crackers for 2026. Six premium single malt whiskies, festive surprises and a tasting guide."
+    content="Azu Spirits luxury whisky Christmas crackers. Six premium single malt whiskies, festive surprises and a tasting guide. A brand new tasting experience made for the Christmas table."
   >
 
   <meta
@@ -67,7 +67,7 @@
 
   <meta
     name="twitter:description"
-    content="Pre-order Azu Spirits luxury whisky Christmas crackers for 2026. Six premium single malt whiskies, festive surprises and a tasting guide."
+    content="Azu Spirits luxury whisky Christmas crackers. Six premium single malt whiskies, festive surprises and a tasting guide. A brand new tasting experience made for the Christmas table."
   >
 
   <meta
@@ -84,7 +84,7 @@
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Whisky Christmas Crackers 2026",
-    "description": "An exciting new Azu Spirits whisky tasting experience is coming for Christmas 2026.",
+    "description": "Azu Spirits luxury whisky Christmas crackers. Six premium single malt whiskies, festive surprises and a tasting guide.",
     "url": "https://www.azuspirits.co.uk/products/whisky-christmas-crackers/",
     "publisher": {
       "@type": "Organization",
@@ -145,7 +145,7 @@
       "name": "When will my order be dispatched?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We have recieved the crackers and started fulfilment, we will start sending via DPD Next Day delivery on the last week of November."
+        "text": "We use DPD reliable shipping. Please allow 3 - 5 days for delivery"
       }
     },
     {
@@ -169,7 +169,7 @@
       "name": "Will my order arrive in time for Christmas?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We are aiming for all pre-orders to arrive by 1 December 2026, comfortably ahead of Christmas. Delivery dates are estimates and may be affected by production or courier delays."
+        "text": "We use DPD for quick and reliable delivery. Orders placed 5 days before should arrive comfortably ahead of Christmas. Last minute orders will be placed through Next Day. Email us with any queries."
       }
     },
    
@@ -2574,18 +2574,6 @@ html {
   <!-- BLIND CHRISTMAS LAUNCH -->
   <main>
 
-
-  <section>
-  <div class="hero-slide">
-    <h1>Luxury Scotch Whisky Christmas Crackers</h1>
-    <h2>Six exceptional single malts. One festive blind tasting experience.</h2>
-    <p class="hero-small-detail">6 x 30ml bottles • Tasting Guide • Wax-sealed envelopes</p>
-    </div>
-    
-  
-  </section>
-  
-
 <!-- ============================================================
      ORDER CTA
      ============================================================ -->
@@ -2641,15 +2629,14 @@ A little whisky discovery, a little friendly competition, and a rather different
 
          
 
-<div class="delivery-estimate">
-  <span class="delivery-icon">📦</span>
-
-  <div class="delivery-text">
-    <strong>Complimentary Delivery by 1 December</strong>
-
-   
+  <div class="delivery-estimate">
+    <span class="delivery-icon">📦</span>
+    <div class="delivery-text">
+      <strong>Free Delivery</strong> — estimated arrival
+      <span class="delivery-date" id="deliveryDateRange">calculating...</span>
+      <span class="delivery-cutoff" id="deliveryCutoff"></span>
+    </div>
   </div>
-</div>
 
 
         <!-- Quantity and Add to Cart -->
@@ -2799,7 +2786,7 @@ A little whisky discovery, a little friendly competition, and a rather different
       <details class="faq-item">
         <summary>When will my order be dispatched?</summary>
         <div class="faq-answer">
-          <p> We have recieved the crackers and started fulfilment, we will start sending via DPD Next Day delivery on the last week of November.
+          <p> We use DPD for quick and reliable shipping. Please allow 3 - 5 days for delivery
           </p>
         </div>
       </details>
@@ -2840,13 +2827,7 @@ A little whisky discovery, a little friendly competition, and a rather different
         <summary>Will my order arrive in time for Christmas?</summary>
         <div class="faq-answer">
           <p>
-            We are aiming for all pre-orders to arrive
-            by 1 December 2026, comfortably ahead
-            of Christmas.
-          </p>
-          <p>
-            Delivery dates are estimates and may be
-            affected by production or courier delays.
+            We use DPD for quick and reliable delivery. Orders placed 5 days before should arrive comfortably ahead of Christmas. Last minute orders will be placed through Next Day. Email us with any queries.
           </p>
         </div>
       </details>
@@ -3224,5 +3205,158 @@ document.addEventListener('DOMContentLoaded', function () {
   window.addEventListener('resize', () => track.scrollTo({ left: active * track.clientWidth, behavior: 'instant' }));
 })();
 </script>
+      <script>
+// Whisky Carousel Functionality
+document.addEventListener('DOMContentLoaded', function() {
+  const track = document.querySelector('.carousel-track');
+  const cards = Array.from(track.children);
+  const nextButton = document.querySelector('.carousel-btn.next');
+  const prevButton = document.querySelector('.carousel-btn.prev');
+  const dotsContainer = document.querySelector('.premium-spirits-showcase .carousel-dots');
+  
+  // Determine cards per view based on screen size
+  function getCardsPerView() {
+    if (window.innerWidth <= 640) return 1;
+    if (window.innerWidth <= 968) return 2;
+    return 3;
+  }
+  
+  let cardsPerView = getCardsPerView();
+  let currentIndex = 0;
+  const maxIndex = Math.max(0, cards.length - cardsPerView);
+  
+  // Create dots
+  function createDots() {
+    dotsContainer.innerHTML = '';
+    const numDots = maxIndex + 1;
+    for (let i = 0; i < numDots; i++) {
+      const dot = document.createElement('div');
+      dot.classList.add('dot');
+      if (i === 0) dot.classList.add('active');
+      dot.addEventListener('click', () => moveToSlide(i));
+      dotsContainer.appendChild(dot);
+    }
+  }
+  
+  // Update carousel position
+  function updateCarousel() {
+    const cardWidth = cards[0].getBoundingClientRect().width;
+    const gap = 24; // 1.5rem
+    const moveAmount = -(currentIndex * (cardWidth + gap));
+    track.style.transform = `translateX(${moveAmount}px)`;
+    
+    // Update dots
+    const dots = Array.from(dotsContainer.children);
+    dots.forEach((dot, index) => {
+      dot.classList.toggle('active', index === currentIndex);
+    });
+  }
+  
+  // Move to specific slide
+  function moveToSlide(targetIndex) {
+    currentIndex = Math.max(0, Math.min(targetIndex, maxIndex));
+    updateCarousel();
+  }
+  
+  // Next button
+  nextButton.addEventListener('click', () => {
+    if (currentIndex < maxIndex) {
+      currentIndex++;
+      updateCarousel();
+    }
+  });
+  
+  // Previous button
+  prevButton.addEventListener('click', () => {
+    if (currentIndex > 0) {
+      currentIndex--;
+      updateCarousel();
+    }
+  });
+  
+  // Handle window resize
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      const newCardsPerView = getCardsPerView();
+      if (newCardsPerView !== cardsPerView) {
+        cardsPerView = newCardsPerView;
+        currentIndex = 0;
+        createDots();
+        updateCarousel();
+      }
+    }, 250);
+  });
+  
+  // Initialize
+  createDots();
+  updateCarousel();
+});
+</script>
+  <script>
+  // Estimates use UK time. Working days here are Monday–Friday (bank holidays not excluded).
+function calculateDeliveryWindow(now = new Date()) {
+  const dateEl = document.getElementById('deliveryDateRange');
+  const cutoffEl = document.getElementById('deliveryCutoff');
+  if (!dateEl || !cutoffEl) return;
+
+  const parts = Object.fromEntries(
+    new Intl.DateTimeFormat('en-GB', {
+      timeZone: 'Europe/London',
+      year: 'numeric',
+      month: 'numeric',
+      day: 'numeric'
+    }).formatToParts(now).map(p => [p.type, p.value])
+  );
+
+  const dispatch = new Date(
+    Date.UTC(+parts.year, +parts.month - 1, +parts.day)
+  );
+
+  // One working day for dispatch: Monday to Friday.
+  do {
+    dispatch.setUTCDate(dispatch.getUTCDate() + 1);
+  } while (
+    dispatch.getUTCDay() === 0 ||
+    dispatch.getUTCDay() === 6
+  );
+
+  // Two delivery days: Monday to Saturday, excluding Sunday.
+  const arrival = new Date(dispatch);
+  for (let i = 0; i < 2; i++) {
+    do {
+      arrival.setUTCDate(arrival.getUTCDate() + 1);
+    } while (arrival.getUTCDay() === 0);
+  }
+
+  dateEl.textContent = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'UTC',
+    weekday: 'long',
+    day: 'numeric',
+    month: 'long'
+  }).format(arrival);
+
+  cutoffEl.innerHTML =
+    'Free UK mainland delivery.<br>' +
+    'Prefer a particular delivery date? Email ' +
+    '<a href="mailto:enquiries@azuspirits.co.uk">' +
+    'enquiries@azuspirits.co.uk</a> before ordering.';
+
+  // Hide the estimate only on an empty cart page.
+  const isCartPage = /^\/cart(?:\/|\.html|$)/.test(
+    window.location.pathname
+  );
+  const estimate = dateEl.closest('.delivery-estimate');
+
+  if (estimate) {
+    estimate.hidden =
+      isCartPage &&
+      typeof cart !== 'undefined' &&
+      cart.items.length === 0;
+  }
+}
+calculateDeliveryWindow();
+  </script>
 </body>
 </html>

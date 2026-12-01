@@ -156,7 +156,7 @@ const products = {
     price: 52.00,
     priceId: 'price_1SLSUCDLWuae7NssKYS4Jx7b',
     image: 'https://www.azuspirits.co.uk/images/products/london-gins.jpg',
-    stock: 'in-stock'
+    stock: 'sold-out'
   },
   'devon-gins-tasting-gift': {
     name: 'Devon Gins Tasting Set',

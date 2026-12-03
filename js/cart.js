@@ -207,7 +207,7 @@ const products = {
     price: 55.00,
     priceId: 'price_1SLSZ8DLWuae7NssGHl64wqJ',
     image: 'https://www.azuspirits.co.uk/images/products/whisky-tasting-gift-set.jpg',
-    stock: 'sold-out'
+    stock: 'in-stock'
   },
   'luxury-single-malt-whisky': {
     name: 'Luxury Single Malt Whisky Tasting Gift Set',

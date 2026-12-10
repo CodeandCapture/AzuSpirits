@@ -217,6 +217,16 @@ const products = {
     stock: 'sold-out'    
      
   },
+       
+         'aged-rare-single-malt-whisky': {
+    name: 'Aged and Rare Single Malt Tasting Gift Set',
+    price: 195.00,
+    priceId: 'price_1UkvOCDLWuae7NssXp9xXGYk',
+    image: 'https://www.azuspirits.co.uk/images/products/aged-rare-single-malt.jpg',
+    stock: 'in-stock'    
+     
+  },
+  
           'scottish-whisky-tasting-tour-gift-set': {
     name: 'The Scottish Whisky Tasting Tour: Blind Tasting Gift Set',
     price: 95.00,

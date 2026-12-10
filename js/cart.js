@@ -214,7 +214,7 @@ const products = {
     price: 110.00,
     priceId: 'price_1SLSbYDLWuae7NssO2HhSFVk',
     image: 'https://www.azuspirits.co.uk/images/products/luxury-scotch-whisky-gift-alt4.jpg',
-    stock: 'sold-out'    
+    stock: 'in-stock'    
      
   },
        

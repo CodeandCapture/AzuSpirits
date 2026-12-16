@@ -185,7 +185,7 @@ const products = {
         price: 50.00,
         priceId: 'price_1SQA7EDLWuae7NssnnHeOJSQ',
         image: 'https://www.azuspirits.co.uk/images/products/south-west-gin-gift-set.jpg',
-        stock: 'in-stock'    
+        stock: 'sold-out'    
     },
 
   'regions-of-scotland-whisky-tasting-set': {
@@ -259,7 +259,7 @@ name: 'South West Craft Gin Sharing Box',
 price: 100.00,
 priceId: 'price_1SQn3qDLWuae7NssJ2V53SfR',
 image: 'https://www.azuspirits.co.uk/images/products/south-west-specialist-sharing.png',
-stock: 'in-stock'         
+stock:  'sold-out'        
     
   },
 

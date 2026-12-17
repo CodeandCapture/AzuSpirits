@@ -207,7 +207,7 @@ const products = {
     price: 55.00,
     priceId: 'price_1SLSZ8DLWuae7NssGHl64wqJ',
     image: 'https://www.azuspirits.co.uk/images/products/whisky-tasting-gift-set.jpg',
-    stock: 'in-stock'
+    stock: 'sold-out'
   },
   'luxury-single-malt-whisky': {
     name: 'Luxury Single Malt Whisky Tasting Gift Set',
@@ -251,7 +251,7 @@ name: 'The Founders Selection Whisky Sharing Box',
 price: 115.00,
 priceId: 'price_1SQb16DLWuae7Nss4HRygByM',
 image: 'https://www.azuspirits.co.uk/images/products/scotch-whisky-tasting-box.JPG',
-stock: 'in-stock'     
+stock: 'sold-out'     
   },
 
   'south-west-gin-sharing-box': {

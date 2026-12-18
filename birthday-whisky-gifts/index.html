@@ -6,7 +6,7 @@
 
   <!-- Primary SEO -->
   <title>Birthday Whisky Gift Sets UK | Unusual Scotch Whisky Gifts | Azu Spirits</title>
-  <meta name="description" content="The most unusual birthday whisky gift in the UK. Six rare single malts in a blind tasting set — featuring expressions like Ledaig 18 and Bunnahabhain 22. Free DPD delivery. Includes a personalised gift message. From £52." />
+  <meta name="description" content="The most unusual birthday whisky gift in the UK. Six rare single malts in a blind tasting set — featuring expressions like Ledaig 18, Tobermory 32 Oloroso Finish and Laphroaig 30. Free DPD delivery. Includes a personalised gift message. From £52." />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -71,7 +71,7 @@
         "name": "What makes Azu Spirits a good birthday whisky gift?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Our blind tasting sets include rare aged single malts — like the Ledaig 18 Year (£100+ bottle) — that you simply can't get in any other tasting format. The blind reveal format makes it a proper experience, not just another bottle. It's an unusual birthday whisky gift that a whisky lover will genuinely remember."
+          "text": "Our blind tasting sets include rare aged single malts — like the Ledaig 18 Year (£100+ bottle) and Tobermory 32 1994 Oloroso Finish — that you simply can't get in any other tasting format. The blind reveal format makes it a proper experience, not just another bottle. It's an unusual birthday whisky gift that a whisky lover will genuinely remember."
         }
       },
       {
@@ -103,7 +103,7 @@
         "name": "What birthday whisky gift would suit a serious connoisseur?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The Luxury Single Malt collection. It features six bottles worth over £1,000 in total — including a Bunnahabhain 22 Year PX Finish (£350+ bottle) — in a tasting format that even seasoned whisky drinkers rarely get to experience."
+          "text": "The Aged and Rare Single Malt collection. It features six bottles worth £2,000 in total — including Laphroaig 30 (£750) and Tobermory 32 Oloroso Finish — in a tasting format that even seasoned whisky drinkers rarely get to experience."
         }
       },
       {
@@ -111,7 +111,7 @@
         "name": "Is a whisky tasting set a good gift for a 30th, 40th or 50th birthday?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Absolutely. Our tasting sets work brilliantly for milestone birthdays. For a 30th, the Six Styles or Regions of Scotland set is ideal. For a 40th or 50th, the Luxury Single Malt collection — with decades-aged expressions — makes a truly memorable and thoughtful birthday whisky gift."
+          "text": "Absolutely. Our tasting sets work brilliantly for milestone birthdays. For a 30th, The Scottish Tasting Tour set is a thoughtful and unique whisky gift. For a 40th or 50th, the Luxury Single Malt collection — with decades-aged expressions — makes a truly memorable and thoughtful birthday whisky gift."
         }
       }
     ]
@@ -592,7 +592,35 @@
     display: none;
   }
 } 
+ /* Sold out badge on whisky gifts */
+.featured-image {
+    position: relative;
+}
 
+.sold-out-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #8b1538;
+    color: #fff;
+    padding: 8px 15px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border-radius: 2px;
+    z-index: 2;
+}
+
+/* Sold out button styling */
+.sold-out-cta {
+    display: inline-block;
+    background: #777 !important;
+    color: #fff !important;
+    cursor: default;
+    pointer-events: none;
+    opacity: 0.9;
+}
 </style>
   
   <link rel="stylesheet" href="/css/age-gate.css">
@@ -689,7 +717,7 @@
 <section class="intro-band">
   <div class="inner">
     <h2>Why a Whisky Tasting Set Makes the Perfect Birthday Gift</h2>
-    <p>Buying a whisky gift for an enthusiast can be harder than you think. Bottles are hard to choose, and the standard miniature sets feature the staples whisky lovers have likely tried before. We carefully select the single malts to present a premium and diverse tasting experience, and the unique blind tasting format, gift box and optional gift note create a thoughtful and personal birthday gift.  Six numbered bottles arrive blind, so the recipient has to nose, taste and guess before the wax-sealed envelope reveals what they've been drinking. Featuring rare aged expressions like the <strong>Ledaig 18 Year</strong> (a bottle that retails for £100+) and the <strong>Bunnahabhain 22 Year PX Finish</strong> (£350+ a bottle), these are birthday whisky gifts that even serious connoisseurs haven't tried in tasting format before.</p>
+    <p>Buying a whisky gift for an enthusiast can be harder than you think. Bottles are hard to choose, and the standard miniature sets feature the staples whisky lovers have likely tried before. We carefully select the single malts to present a premium and diverse tasting experience, and the unique blind tasting format, gift box and optional gift note create a thoughtful and personal birthday gift.  Six numbered bottles arrive blind, so the recipient has to nose, taste and guess before the wax-sealed envelope reveals what they've been drinking. Featuring rare aged expressions like the <strong>Ledaig 18 Year</strong> (a bottle that retails for £100+), <strong>Tobermory 32 1994 Oloroso Cask</strong>, and the <strong>Laphroaig 30</strong> (£750 a bottle), these are birthday whisky gifts that even serious connoisseurs haven't tried in tasting format before.</p>
   </div>
 </section>
 
@@ -701,13 +729,7 @@
 
     <div class="guide-grid">
 
-      <div class="guide-card" data-aos="fade-up" data-aos-delay="0">
-   
-        <p class="for-who">Best For: Beginners</p>
-        <h3>Six Styles of Scotch</h3>
-        <p>They're curious about whisky but don't know where to start. Six styles — from light and floral to bold and peaty — let them discover their preference. A birthday whisky gift that teaches as it delights.</p>
-        <a href="https://www.azuspirits.co.uk/products/scotch-whisky-tasting-set-for-beginners/">View Set →</a>
-      </div>
+     
 
       <div class="guide-card" data-aos="fade-up" data-aos-delay="100">
      
@@ -716,13 +738,20 @@
         <p>They know their Islay from their Speyside. Now they can test that knowledge blind. A tour of Scotland's regions with 15-year aged expressions — a birthday whisky gift for the enthusiast.</p>
         <a href="https://www.azuspirits.co.uk/products/regions-of-scotland-whisky-tasting-set/">View Set →</a>
       </div>
+       <div class="guide-card" data-aos="fade-up" data-aos-delay="0">
+   
+        <p class="for-who">Best For: A Personal Gift</p>
+        <h3>The Scottish Tasting Tour</h3>
+        <p>Featuring six limited editions hand selected by Founder Ellie during our 26 Scottish Tour. Includes recommended stays, restaurants and local experiences. An exclusive selection and chance to taste some premium-aged single malts.</p>
+        <a href="https://www.azuspirits.co.uk/products/scottish-tasting-tour-whisky-gift-set">View Set →</a>
+      </div>
 
       <div class="guide-card" data-aos="fade-up" data-aos-delay="200">
      
         <p class="for-who">Best For: Milestone Birthdays (40th, 50th, 60th)</p>
-        <h3>Luxury Single Malt</h3>
-        <p>Six bottles worth over £1,000. Including a Bunnahabhain 22 Year aged expression that most whisky lovers have never tasted. The ultimate birthday whisky gift for a special occasion.</p>
-        <a href="https://www.azuspirits.co.uk/products/luxury-single-malt-whisky-tasting-set/">View Set →</a>
+        <h3>Aged and Rare Single Malt Whisky</h3>
+        <p>Six bottles worth £2,000. Including a Tobermory 32 1994 Oloroso Finish expression that most whisky lovers have never tasted. The ultimate birthday whisky gift for a special occasion.</p>
+        <a href="https://www.azuspirits.co.uk/products/aged-rare-single-malt-whisky-tasting-set">View Set →</a>
       </div>
 
       <div class="guide-card" data-aos="fade-up" data-aos-delay="300">
@@ -744,24 +773,7 @@
 
     <div class="products-grid">
 
-      <!-- Six Styles -->
-      <div class="product-card" data-aos="fade-up" data-aos-delay="0">
-        <div class="product-img">
-          <img src="https://www.azuspirits.co.uk/images/products/six-styles-scotch-alt2.jpg" alt="Six Styles of Scotch birthday whisky gift set featuring Ledaig 18" loading="lazy">
-          <span class="price-badge">£63</span>
-          <span class="birthday-tag">🎂 Most Popular Birthday Gift</span>
-        </div>
-        <div class="product-body">
-          <p class="best-for">Best for: <span>Beginners & All-Rounders</span></p>
-          <h3>Six Styles of Single Malt Scotch</h3>
-          <div class="highlights">
-            <p class="label">Includes Rare 18-Year Expression:</p>
-            <p>Ledaig 18 (£100+ bottle) · Oban 14 · Talisker 10<br>Glenkinchie 12 · Auchentoshan American Oak · Glen Moray Peated</p>
-          </div>
-          <p>The ideal birthday whisky gift for someone just discovering single malt. Six styles — from smooth to peaty — so they can find their perfect dram without spending a fortune on bottles they might not love.</p>
-          <a href="https://www.azuspirits.co.uk/products/scotch-whisky-tasting-set-for-beginners/" class="product-cta">View & Buy</a>
-        </div>
-      </div>
+    
 
       <!-- Regions -->
       <div class="product-card" data-aos="fade-up" data-aos-delay="100">
@@ -784,37 +796,37 @@
       <!-- Luxury -->
       <div class="product-card" data-aos="fade-up" data-aos-delay="200">
         <div class="product-img">
-          <img src="https://www.azuspirits.co.uk/images/products/luxury-scotch-whisky-gift-alt4.jpg" alt="Luxury single malt birthday whisky gift with Bunnahabhain 22 Year" loading="lazy">
-          <span class="price-badge">£110</span>
+          <img src="https://www.azuspirits.co.uk/images/products/aged-and-rare-luxury-whisky-gift.png" alt="Luxury single malt birthday whisky gift with Laphroaig 30" loading="lazy">
+          <span class="price-badge">£195</span>
           <span class="birthday-tag">🏆 Milestone Birthdays</span>
         </div>
         <div class="product-body">
           <p class="best-for">Best for: <span>Serious Connoisseurs · 40th, 50th, 60th</span></p>
-          <h3>Luxury Single Malt Collection</h3>
+          <h3>Aged and Rare Single Malt Collection</h3>
           <div class="highlights">
             <p class="label">Six Bottles Worth Over £1,000:</p>
-            <p>Bunnahabhain 22 Year PX Finish 1997 (£350+ bottle)<br>Tobermory 24 · Edradour 21 · Octomore 14.4 · Dalmore Portwood</p>
+            <p>Laphroaig 30, Tobermory 32 1994 Oloroso Finish <br>Tobermory 21 Manzanilla · Kilchoman 20 · Octomore 16.2 · Aberfeldy 21 Pauillac Finish</p>
           </div>
           <p>The birthday whisky gift for someone who has tried everything. Ultra-rare aged expressions that even seasoned whisky drinkers haven't encountered in tasting format. For a 40th, 50th or 60th birthday, this is the one.</p>
-          <a href="https://www.azuspirits.co.uk/products/luxury-single-malt-whisky-tasting-set/" class="product-cta">View & Buy</a>
+          <a href="https://www.azuspirits.co.uk/products/aged-rare-single-malt-whisky-tasting-set" class="product-cta">View & Buy</a>
         </div>
       </div>
 
-      <!-- Founders -->
+      <!-- Tour -->
       <div class="product-card" data-aos="fade-up" data-aos-delay="300">
         <div class="product-img">
-          <img src="https://www.azuspirits.co.uk/images/products/whisky-tasting-gift-set.jpg" alt="Founder's selection birthday whisky gift" loading="lazy">
-          <span class="price-badge">£55</span>
+          <img src="https://www.azuspirits.co.uk/images/products/scottish-tasting-tour-gift-set.jpg" alt="Scottish whisky lover birthday gift" loading="lazy">
+          <span class="price-badge">£95</span>
         </div>
         <div class="product-body">
           <p class="best-for">Best for: <span>The Adventurous Whisky Lover</span></p>
-          <h3>The Founder's Selection</h3>
+          <h3>The Scottish Tasting Tour</h3>
           <div class="highlights">
-            <p class="label">Personally Curated Mystery Collection:</p>
-            <p>Six exceptional single malts hand-selected by founder Ellie Gibson — a surprise journey through Scotland's finest distilleries</p>
+            <p class="label">Six hand-selected single malts</p>
+            <p>Six exceptional single malts brought back from Scotland with a illustrated tasting guide for an entertaining blind tasting. Featuring Aberfeldy 21 Pauillac Finish, Ledaig Castaway, Glenturret Eclosion, Tobermory 21 Manzanilla Finish, Kilchoman & Laphroaig Lore. </p>
           </div>
-          <p>A birthday whisky gift with an extra layer of mystery. Six premium single malts personally chosen by our founder — unknown until the wax-sealed envelope is opened. Perfect for whisky lovers who love a surprise.</p>
-          <a href="https://www.azuspirits.co.uk/products/founders-selection-whisky-gift-set/" class="product-cta">View & Buy</a>
+          <p>A birthday whisky gift with a personal touch. Includes recommendations for luxurious hotel stays, eateries and local experiences. A exclusive chance to discover the people, stories and places behind Scottish single malt whisky.</p>
+          <a href="https://www.azuspirits.co.uk/products/scottish-tasting-tour-whisky-gift-set/" class="product-cta">View & Buy</a>
         </div>
       </div>
 
@@ -869,7 +881,7 @@
       <div class="reason" data-aos="fade-up">
         <div>
           <h4>Rare Aged Expressions</h4>
-          <p>We include aged single malts — like a 22-year Bunnahabhain and 18-year Ledaig — that simply aren't available in tasting format anywhere else. This is a birthday whisky gift they genuinely won't have tried before.</p>
+          <p>We include exceptionally aged single malts — like a 30 year Laphroaig, 32 Tobermory 1994 Oloroso and Aberfeldy 21 Pauillac Finish — that simply aren't available in tasting format anywhere else. This is a birthday whisky gift they genuinely won't have tried before.</p>
         </div> 
       </div>
       <div class="reason" data-aos="fade-up" data-aos-delay="100">
@@ -938,12 +950,13 @@
 
     <div class="faq-item">
       <h3>What's the best birthday whisky gift for a 40th, 50th or 60th birthday?</h3>
-      <p>For a milestone birthday, the Luxury Single Malt collection is the standout choice. It features six bottles collectively worth over £1,000 — including a Bunnahabhain 22 Year PX Finish from 1997, which retails at £350+ a bottle. It's a birthday whisky gift worthy of the occasion, featuring aged expressions that most whisky lovers have never encountered in tasting format.</p>
+      <p>For a milestone birthday, the Aged and Rare collection is the standout choice. It features six bottles collectively worth £2,000 — including a Tobermory 32 1994 Oloroso Finish and Laphraig 30 year alongside four other premium single malts. It's a birthday whisky gift worthy of the occasion, featuring aged expressions that most whisky lovers have never encountered in tasting format.</p>
     </div>
 
     <div class="faq-item">
       <h3>Is a whisky tasting set a good birthday gift for a woman?</h3>
-      <p>Absolutely. Around 85% of our customers are women — either buying for themselves or as gifts. Whisky is for everyone, and the blind tasting format is particularly popular with people who are approaching the category fresh, without the weight of preconceptions about what they "should" like. Our birthday whisky gift sets are designed to be accessible and enjoyable regardless of experience level.</p>
+      <p>Absolutely! Whisky is for everyone, and a whisky tasting set makes a thoughtful and memorable birthday gift for any woman who enjoys discovering something new. Our founder is a woman and a passionate single malt whisky enthusiast herself, so we know first-hand that a love of whisky knows no gender. A blind tasting is also a wonderful way to explore different flavours, aromas and styles, whether you're a seasoned whisky drinker or just beginning your whisky journey.
+       </p>
     </div>
 
     <div class="faq-item">

@@ -287,7 +287,7 @@ stock: 'sold-out'
     price: 99.00,
     priceId: 'price_1UYEfzDLWuae7Nss6NrWc5MM',
     image: 'https://www.azuspirits.co.uk/images/products/azu-whisky-christmas-crackers-inside-alt2.jpeg',
-    stock: 'in-stock',
+    stock: 'sold-out'
   },
 
     'craft-gin-christmas-crackers': {
@@ -295,7 +295,7 @@ stock: 'sold-out'
     price: 75.00,
     priceId: 'price_1UYEiyDLWuae7NssZDswhyAj',
     image: 'https://www.azuspirits.co.uk/images/products/gin-christmas-crackers-2026',
-    stock: 'in-stock'
+    stock: 'sold-out'
   }
 };
 
